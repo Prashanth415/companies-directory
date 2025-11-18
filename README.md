@@ -1,7 +1,6 @@
 🏢 Companies Directory
 
-A modern and responsive web application for browsing, searching, and managing company listings.
-Built with React, Redux Toolkit, and Tailwind CSS, fetching data from a local JSON file.
+A modern and responsive web application for browsing, searching, and managing company listings. Built with React, Redux Toolkit, and Tailwind CSS, fetching data from a local JSON file.
 
 🚀 Features
 
@@ -25,13 +24,11 @@ Styling: Tailwind CSS
 
 Data Source: Local JSON file
 
-💻 GitHub and Deploy Link
+💻 GitHub and Live App
 
-Clone the repository
+GitHub Repository: https://github.com/Prashanth415/companies-directory/
 
-GitHub: https://github.com/Prashanth415/companies-directory/
-
-AppLink https://companies-directory-prashanth.netlify.app/
+Live App: https://companies-directory-prashanth.netlify.app/
 
 🧑‍💻 Author
 
