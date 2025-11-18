@@ -25,26 +25,13 @@ Styling: Tailwind CSS
 
 Data Source: Local JSON file
 
-💻 Installation & Setup
+💻 GitHub and Deploy Link
 
 Clone the repository
 
-git clone https://github.com/your-username/companies-directory.git
-cd companies-directory
+GitHub: https://github.com/Prashanth415/companies-directory/
 
-
-Install dependencies
-
-npm install
-
-
-Run the development server
-
-npm run dev
-
-
-Open http://localhost:5173
- in your browser.
+AppLink https://companies-directory-prashanth.netlify.app/
 
 🧑‍💻 Author
 
